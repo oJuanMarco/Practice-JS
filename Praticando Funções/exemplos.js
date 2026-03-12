@@ -1,0 +1,64 @@
+//FUNCTION
+
+// elevar um número x a uma potência y
+// function calculaPotencia(num,pow){
+//     let resultado = 1;
+
+//     for(let i = 0;i<pow;i++){
+//         resultado *=num;
+//     }
+//     return resultado;
+// }
+
+// console.log(calculaPotencia(2,4));
+// console.log(calculaPotencia(3,2));
+
+
+
+// EXPRESSÃO DE FUNÇÃO
+
+// criar função que calcula o fatorial de um número usando recursão
+// const fatorial = function f(num){
+//     if(num===0||num===1) return 1;
+//     return num*f(num-1);
+// }
+// console.log(fatorial(5));
+
+
+
+// ARROW FUNCTIONS
+// criar uma função para calcular juros compostos
+// função deve receber os valores no formato inteiro: % de juros e tempo
+// fórmula: valor*(juro^tempo)
+
+// const calculaJuros = (valor, juros, tempo)=>{
+//     let taxaJuros = (juros/100)+1;
+//     return valor*Math.pow(taxaJuros,tempo);
+// }
+
+// console.log(calculaJuros(1000,5,2));
+
+
+
+//CALLBACKS
+
+//criar uma função que faça operações matemáticas entre 2 valores (soma e multiplicação)
+// função deve receber por parâmetro: op. desejada, valor1 e valor2 
+
+// function soma(a,b){return a+b};
+// function multiplica(a,b){return a*b};
+// function calcula(fnOperação,valor1,valor2){
+//     return fnOperação(valor1,valor2);
+// }
+// console.log(calcula(soma,5,5));
+// console.log(calcula(multiplica,5,5));
+
+//criar uma função que emita uma mensagem caso o usuário x não esteja
+//interagindo com o sistema após qtd.y de tempo
+
+// const usuario = "4545656";
+
+// const avisaUsuario = usuario => console.log(`Sessão de ${usuario} está inativa`);
+// setTimeout(avisaUsuario,2000,usuario);
+
+// setTimeout(usuario=>console.log(`Sessão de ${usuario} está inativa`),4000,usuario);
